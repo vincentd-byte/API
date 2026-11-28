@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>API Explorer</h1>
+        <p>Discover how websites retrieve external data.</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>User Directory</h2>
+            <p>Information retrieved from JSONPlaceholder API.</p>
+
+            <input type="text" id="searchInput" placeholder="Search by name or email...">
+
+            <button id="loadButton">Reload API Data</button>
+        </section>
+
+        <p id="status">Loading users...</p>
+
+        <section id="userContainer" class="user-grid"></section>
+    </main>
+
+    <footer>
+        <p>Built with HTML, CSS, JavaScript and a public API.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
